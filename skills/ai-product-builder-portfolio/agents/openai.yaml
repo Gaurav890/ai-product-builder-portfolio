@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Product Builder Portfolio"
+  short_description: "Export AI case studies with real product media"
+  default_prompt: "Use $ai-product-builder-portfolio to export this repository into a portfolio-ready case study package with verified screenshots and demo video where possible."
